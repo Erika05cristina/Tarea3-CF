@@ -1,0 +1,12 @@
+# Rust's output directory
+target
+
+# Local settings
+.soroban
+.stellar
+
+**/*.wasm
+**/*.optimized.wasm
+.idea
+.vscode
+.DS_Store
